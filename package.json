@@ -1,0 +1,31 @@
+{
+  "name": "lexico",
+  "version": "1.0.0",
+  "description": "Jogo diário de palavras",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist --nojekyll"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/welyngton/lexico.git"
+  },
+  "author": "Welyngton Dal Prá <welyngton.dp@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/welyngton/lexico/issues"
+  },
+  "homepage": "https://github.com/welyngton/lexico#readme",
+  "dependencies": {
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "type": "module",
+  "private": true
+}
